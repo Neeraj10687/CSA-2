@@ -225,7 +225,7 @@ def upload_file():
         engines = {"LocalDB": {"result": "malicious", "engine_name": "Local Signature DB"}}
         log_event(event_type="manual_file_scan", file_path=path, hashes=hashes, vt_result={"counts":counts,"engines":engines})
         notify(event_type="manual_file_scan", file_path=path, hashes=hashes, vt_result={"counts":counts,"engines":engines})
-        return render_template("file_result.html", vt_result=engines, counts=counts, hashes=hashes)
+        return render_template("file_results.html", vt_result=engines, counts=counts, hashes=hashes)
 
     # 2) History/cache check
     cached = history_db.get_cached_result(sha256, "sha256")

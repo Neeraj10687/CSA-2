@@ -1,7 +1,7 @@
 {
     "vt_api_key": "ede2b5f140ae21218912f371bbd98f4e1c351b30c5620ba5f9101da7591e9ac4",
-    "watchdog_folders": "C:/Users/User/Desktop/test/\r\nC:/Users/User/Desktop/PROJ/",
+    "watchdog_folders": "C:/Users/User/Desktop/test/\r\nC:/Users/User/Desktop/PROJ/nithis/check",
     "discord_webhook": "https://discord.com/api/webhooks/1445820157883584512/HlbXs8nPx04Oipht1HHzorzvDSkn5IKhHGvEjxEr7yUrmB8WUcWUIFEFLg28WJl79qgG",
-    "email_to": "nidhishchandran24@gmail.com",
+    "email_to": "neerajnrj10@gmail.com",
     "scanning_enabled": "yes"
 }
